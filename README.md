@@ -47,3 +47,9 @@ Better UI screens (start / game over)
 High score saving
 Improved animations and effects
 
+## Gameplay Screenshot
+
+![Gameplay](DemoScreenshots/gameplay1.png)
+![Gameplay](DemoScreenshots/gameplay2.png)
+![Gameplay](DemoScreenshots/gameplay3.png)
+![Gameplay](DemoScreenshots/rec.mp4)
